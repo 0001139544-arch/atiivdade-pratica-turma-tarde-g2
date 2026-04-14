@@ -1,7 +1,6 @@
 package org.senai.exemplos;
 
 public abstract class Funcionario {
-    //teste
     protected String nome;
     protected double salario;
 

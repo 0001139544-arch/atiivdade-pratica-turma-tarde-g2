@@ -2,7 +2,6 @@ package org.senai.exemplos;
 
 public class Main {
     public static void main(String[] args) {
-        //teste
 
         Gerente func1 = new Gerente("Gustavo", 3000, 500);
         func1.mostrarDados();
